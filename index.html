@@ -1,0 +1,378 @@
+<!DOCTYPE html>
+<html lang="id" class="scroll-smooth">
+<head>
+    <meta charset="UTF-8">
+    <title>Diskominfo Kab. Pemalang</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    
+    <!-- Tailwind CSS - CDN untuk development only -->
+    <!-- Untuk production, gunakan: npm install tailwindcss -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    
+    <!-- Google Fonts - Poppins -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: {
+                        primary: '#0057a3',
+                        'primary-soft': '#e5f1ff',
+                        accent: '#f7a823',
+                        dark: '#1b2430',
+                    },
+                    fontFamily: {
+                        sans: ['Poppins', 'sans-serif'],
+                    },
+                }
+            }
+        }
+    </script>
+
+    <style>
+        body{
+            font-family: 'Poppins', sans-serif;
+        }
+        
+        .card-hover {
+            transition: all 0.3s ease;
+        }
+        
+        .card-hover:hover {
+            transform: translateY(-4px);
+            box-shadow: 0 20px 40px rgba(0,0,0,0.1);
+        }
+    </style>
+</head>
+<body class="bg-gray-50">
+
+    <!-- TOP BAR -->
+    <div class="bg-primary text-white text-sm py-2 px-4">
+        <div class="max-w-7xl mx-auto flex justify-between items-center flex-wrap gap-2">
+            <span class="opacity-90">Informasi terkini Diskominfo Pemalang • Struktur organisasi 2024 telah diperbarui</span>
+            <div class="flex gap-4 items-center">
+                <span class="text-xs">Pemalang, Jawa Tengah</span>
+                <a href="#" class="hover:text-gray-200 transition">ID</a>
+                <a href="#" class="hover:text-gray-200 transition">EN</a>
+            </div>
+        </div>
+    </div>
+
+    <!-- HEADER -->
+    <header class="bg-white shadow-sm sticky top-0 z-50">
+        <div class="max-w-7xl mx-auto px-4 py-3">
+            <div class="flex items-center justify-between gap-4 flex-wrap">
+                <a href="index.html" class="flex items-center gap-3">
+                    <img src="logo.png" alt="Logo Diskominfo Pemalang" class="w-30 h-14 object-contain">
+                    <div>
+                        <h1 class="text-primary font-bold text-base uppercase tracking-wide">Diskominfo Kab. Pemalang</h1>
+                        <p class="text-gray-600 text-xs">Dinas Komunikasi dan Informatika Kabupaten Pemalang</p>
+                    </div>
+                </a>
+                
+                <form class="flex items-center gap-2">
+                    <input type="text" placeholder="Cari berita, layanan, atau dokumen..." 
+                           class="border border-gray-300 rounded-full px-4 py-2 text-sm w-64 focus:outline-none focus:ring-2 focus:ring-primary/30 focus:border-primary transition">
+                    <button type="submit" class="bg-primary hover:bg-blue-700 text-white px-5 py-2 rounded-full text-sm font-medium transition shadow-md hover:shadow-lg">
+                        Cari
+                    </button>
+                </form>
+            </div>
+        </div>
+    </header>
+
+    <!-- NAV -->
+    <nav class="bg-white border-t border-b border-gray-200 sticky top-[73px] z-40">
+        <div class="max-w-7xl mx-auto px-4">
+            <div class="flex gap-6 text-sm overflow-x-auto">
+                <a href="index.html" class="py-3 px-1 border-b-2 border-accent text-primary font-semibold whitespace-nowrap">Beranda</a>
+                <a href="profil.html" class="py-3 px-1 border-b-2 border-transparent text-gray-600 hover:text-primary hover:border-gray-300 transition whitespace-nowrap">Profil</a>
+                <a href="faq.html" class="py-3 px-1 border-b-2 border-transparent text-gray-600 hover:text-primary hover:border-gray-300 transition whitespace-nowrap">FAQ</a>
+                <a href="sakip.html" class="py-3 px-1 border-b-2 border-transparent text-gray-600 hover:text-primary hover:border-gray-300 transition whitespace-nowrap">SAKIP</a>
+                <a href="layanan.html" class="py-3 px-1 border-b-2 border-transparent text-gray-600 hover:text-primary hover:border-gray-300 transition whitespace-nowrap">Layanan Publik</a>
+            </div>
+            </div>
+        </div>
+    </nav>
+
+    <!-- MAIN LAYOUT -->
+    <main class="max-w-7xl mx-auto px-4 py-8">
+        <div class="grid lg:grid-cols-3 gap-6">
+
+            <!-- LEFT SECTION (2 COLUMNS) -->
+            <div class="lg:col-span-2 space-y-6">
+
+                <!-- HERO CARD -->
+                <article class="bg-white rounded-2xl shadow-lg overflow-hidden transition-all duration-500 hover:shadow-2xl hover:-translate-y-1 card-hover">
+    <div class="relative h-80 bg-gradient-to-br from-blue-600 to-blue-900 flex items-center justify-center overflow-hidden">
+
+        <!-- Gambar Struktur dengan Zoom Hover -->
+        <img src="struktur.jpg" alt="Struktur Organisasi Diskominfo Pemalang"
+     class="absolute inset-0 w-full h-full object-cover z-0">
+        <span class="absolute top-4 left-4 bg-black/70 backdrop-blur-sm text-white px-4 py-1.5 rounded-full text-xs font-semibold">
+            STRUKTUR ORGANISASI
+        </span>
+    </div>
+
+    <div class="p-6 text-center">
+        <div class="flex gap-4 text-xs text-gray-500 mb-2 justify-center">
+            <span>20 Agustus 2025</span>
+            <span>•</span>
+            <span>Bidang Sekretariat</span>
+        </div>
+        <h2 class="text-2xl font-bold text-gray-900 mb-3 leading-tight">
+            Struktur Organisasi Diskominfo Kabupaten Pemalang Tahun 2024
+        </h2>
+        <p class="text-gray-600 mb-4 leading-relaxed">
+            Susunan organisasi, tugas, dan fungsi Dinas Komunikasi dan Informatika Kabupaten Pemalang
+            sebagai acuan penyelenggaraan layanan informasi dan teknologi pemerintahan daerah.
+        </p>
+        <div class="flex items-center justify-between pt-4 border-t border-gray-100">
+            <span class="text-xs text-gray-500">Terakhir diperbarui: 18 November 2025</span>
+            <a href="#" class="bg-primary/10 hover:bg-primary hover:text-white text-primary px-5 py-2 rounded-full text-sm font-medium transition">
+                Lihat struktur lengkap →
+            </a>
+        </div>
+    </div>
+</article>
+
+
+                <!-- BERITA SECTION -->
+                <div>
+                    <div class="flex items-end justify-between mb-5">
+                        <div>
+                            <h2 class="text-2xl font-bold text-gray-900">Berita Terkini</h2>
+                            <p class="text-sm text-gray-500 mt-1">Rilis resmi kegiatan &amp; informasi publik</p>
+                        </div>
+                    </div>
+
+                    <div class="space-y-6">
+                        <!-- BERITA UTAMA -->
+                        <article class="bg-white rounded-2xl shadow-lg overflow-hidden card-hover">
+                            <div class="h-56 bg-gradient-to-br from-primary to-blue-700 flex items-center justify-center">
+                                <div class="text-white text-center font-semibold text-xl px-4">
+                                    Dialog Radio BPS Pemalang
+                                </div>
+                            </div>
+                            <div class="p-6">
+                                <span class="inline-block bg-primary/10 text-primary px-3 py-1 rounded-full text-xs font-bold uppercase tracking-wide mb-3">
+                                    Berita Utama
+                                </span>
+                                <h3 class="text-xl font-bold text-gray-900 mb-2 leading-snug">
+                                    Dialog Radio, Kepala BPS Pemalang Promosikan Sejumlah Layanannya
+                                </h3>
+                                <div class="text-xs text-gray-500 mb-3">
+                                    26 Maret 2025 • Kolaborasi Diskominfo &amp; BPS
+                                </div>
+                                <p class="text-gray-600 text-sm leading-relaxed mb-4">
+                                    Dalam dialog interaktif di radio daerah, Kepala BPS Kabupaten Pemalang memaparkan
+                                    layanan statistik yang dapat dimanfaatkan masyarakat, pelaku usaha, maupun perangkat
+                                    desa untuk pengambilan keputusan berbasis data.
+                                </p>
+                                <div class="flex items-center justify-between pt-4 border-t border-gray-100">
+                                    <span class="text-xs text-gray-500">3 menit waktu baca</span>
+                                    <a href="#" class="text-primary hover:text-blue-700 font-semibold text-sm transition">
+                                        Baca selengkapnya →
+                                    </a>
+                                </div>
+                            </div>
+                        </article>
+                    </div>
+                </div>
+
+            </div>
+
+            <!-- RIGHT SIDEBAR -->
+            <aside class="space-y-6">
+
+                <!-- INFO PUBLIK CARD -->
+                <div class="bg-white rounded-2xl shadow-lg overflow-hidden">
+                    <div class="bg-primary text-white p-5">
+                        <h3 class="text-lg font-bold">Info Publik</h3>
+                        <p class="text-xs opacity-90 mt-1">Dokumen &amp; Pengumuman Terkini</p>
+                    </div>
+                    <div class="p-4 space-y-3 max-h-[500px] overflow-y-auto">
+                        <a href="" class="block p-3 rounded-xl hover:bg-gray-50 transition border border-gray-100">
+                            <div class="flex items-start gap-3">
+                                <span class="bg-primary/10 text-primary px-2 py-1 rounded-lg text-xs font-semibold whitespace-nowrap mt-0.5">
+                                    Infografis
+                                </span>
+                                <div class="flex-1 min-w-0">
+                                    <h4 class="font-semibold text-sm text-gray-900 mb-1">Penilaian Visitasi EPSS Mandiri Diskominfo</h4>
+                                    <p class="text-xs text-gray-500">24 Oktober 2025 • Dokumen ringkas capaian kinerja</p>
+                                </div>
+                            </div>
+                        </a>
+                        
+                        <a href="#" class="block p-3 rounded-xl hover:bg-gray-50 transition border border-gray-100">
+                            <div class="flex items-start gap-3">
+                                <span class="bg-primary/10 text-primary px-2 py-1 rounded-lg text-xs font-semibold whitespace-nowrap mt-0.5">
+                                    Pengumuman
+                                </span>
+                                <div class="flex-1 min-w-0">
+                                    <h4 class="font-semibold text-sm text-gray-900 mb-1">Desk Peta Rencana SPBE 2025</h4>
+                                    <p class="text-xs text-gray-500">30 Oktober 2025 • Jadwal dan materi pendampingan</p>
+                                </div>
+                            </div>
+                        </a>
+                        
+                        <a href="#" class="block p-3 rounded-xl hover:bg-gray-50 transition border border-gray-100">
+                            <div class="flex items-start gap-3">
+                                <span class="bg-primary/10 text-primary px-2 py-1 rounded-lg text-xs font-semibold whitespace-nowrap mt-0.5">
+                                    Laporan
+                                </span>
+                                <div class="flex-1 min-w-0">
+                                    <h4 class="font-semibold text-sm text-gray-900 mb-1">Monitoring Keterbukaan Informasi Publik</h4>
+                                    <p class="text-xs text-gray-500">Triwulan III 2025 • Rekap permohonan</p>
+                                </div>
+                            </div>
+                        </a>
+                        
+                        <a href="#" class="block p-3 rounded-xl hover:bg-gray-50 transition border border-gray-100">
+                            <div class="flex items-start gap-3">
+                                <span class="bg-primary/10 text-primary px-2 py-1 rounded-lg text-xs font-semibold whitespace-nowrap mt-0.5">
+                                    Agenda
+                                </span>
+                                <div class="flex-1 min-w-0">
+                                    <h4 class="font-semibold text-sm text-gray-900 mb-1">Sosialisasi Literasi Digital Masyarakat Desa</h4>
+                                    <p class="text-xs text-gray-500">November 2025 • 12 kecamatan sasaran</p>
+                                </div>
+                            </div>
+                        </a>
+                        
+                        <a href="#" class="block p-3 rounded-xl hover:bg-gray-50 transition border border-gray-100">
+                            <div class="flex items-start gap-3">
+                                <span class="bg-primary/10 text-primary px-2 py-1 rounded-lg text-xs font-semibold whitespace-nowrap mt-0.5">
+                                    PPID
+                                </span>
+                                <div class="flex-1 min-w-0">
+                                    <h4 class="font-semibold text-sm text-gray-900 mb-1">Standar Layanan Informasi Publik</h4>
+                                    <p class="text-xs text-gray-500">Format permohonan, keberatan, dan penyelesaian</p>
+                                </div>
+                            </div>
+                        </a>
+                    </div>
+                </div>
+
+                <!-- HIGHLIGHT NEWS -->
+                <div class="bg-white rounded-2xl shadow-lg overflow-hidden">
+                    <div class="border-b border-gray-200">
+                        <div class="flex">
+                            <button class="flex-1 py-3 px-4 text-sm font-semibold bg-primary/10 text-primary border-b-2 border-primary">
+                                Terbaru
+                            </button>
+                            <button class="flex-1 py-3 px-4 text-sm font-medium text-gray-600 hover:bg-gray-50 transition">
+                                Populer
+                            </button>
+                        </div>
+                    </div>
+                    <div class="divide-y divide-gray-100 max-h-96 overflow-y-auto">
+                        <a href="#" class="flex gap-3 p-4 hover:bg-gray-50 transition">
+                            <div class="w-20 h-16 bg-gradient-to-br from-blue-400 to-blue-600 rounded-lg flex-shrink-0 flex items-center justify-center text-white text-xs font-bold">
+                                Apel
+                            </div>
+                            <div class="flex-1 min-w-0">
+                                <h4 class="font-semibold text-sm text-gray-900 mb-1 line-clamp-2">Diskominfo Gelar Apel Pagi dan Penandatanganan Pakta Integritas</h4>
+                                <p class="text-xs text-gray-500">17 November 2025</p>
+                            </div>
+                        </a>
+                        
+                        <a href="#" class="flex gap-3 p-4 hover:bg-gray-50 transition">
+                            <div class="w-20 h-16 bg-gradient-to-br from-green-400 to-green-600 rounded-lg flex-shrink-0 flex items-center justify-center text-white text-xs font-bold">
+                                SPBE
+                            </div>
+                            <div class="flex-1 min-w-0">
+                                <h4 class="font-semibold text-sm text-gray-900 mb-1 line-clamp-2">Diskominfo Gelar Desk Peta Rencana SPBE 2025</h4>
+                                <p class="text-xs text-gray-500">30 Oktober 2025</p>
+                            </div>
+                        </a>
+                        
+                        <a href="#" class="flex gap-3 p-4 hover:bg-gray-50 transition">
+                            <div class="w-20 h-16 bg-gradient-to-br from-purple-400 to-purple-600 rounded-lg flex-shrink-0 flex items-center justify-center text-white text-xs font-bold">
+                                EPSS
+                            </div>
+                            <div class="flex-1 min-w-0">
+                                <h4 class="font-semibold text-sm text-gray-900 mb-1 line-clamp-2">Penilaian Visitasi EPSS Mandiri</h4>
+                                <p class="text-xs text-gray-500">24 Oktober 2025</p>
+                            </div>
+                        </a>
+                    </div>
+                </div>
+
+                <!-- QUICK LINKS -->
+                <div class="space-y-3">
+                    <a href="#" class="block bg-primary text-white p-4 rounded-xl hover:shadow-lg transition">
+                        <div class="flex items-center justify-between">
+                            <span class="font-semibold">Portal PPID</span>
+                            <span class="text-2xl">→</span>
+                        </div>
+                    </a>
+                    <a href="#" class="block bg-primary text-white p-4 rounded-xl hover:shadow-lg transition">
+                        <div class="flex items-center justify-between">
+                            <span class="font-semibold">Pengaduan Online</span>
+                            <span class="text-2xl">→</span>
+                        </div>
+                    </a>
+                    <a href="#" class="block bg-primary text-white p-4 rounded-xl hover:shadow-lg transition">
+                        <div class="flex items-center justify-between">
+                            <span class="font-semibold">Data Statistik</span>
+                            <span class="text-2xl">→</span>
+                        </div>
+                    </a>
+                </div>
+
+            </aside>
+
+        </div>
+    </main>
+
+    <!-- FOOTER -->
+    <footer class="bg-gray-900 text-gray-300 mt-16">
+        <div class="max-w-7xl mx-auto px-4 py-12">
+            <div class="grid md:grid-cols-3 gap-8 mb-8">
+                <div>
+                    <div class="flex items-center gap-3 mb-4">
+                        <img src="logo.png" alt="Logo" class="w-30 h-10">
+                        <div>
+                            <h3 class="font-bold text-white text-sm">Diskominfo Kab. Pemalang</h3>
+                            <p class="text-xs text-gray-400">Dinas Komunikasi dan Informatika</p>
+                        </div>
+                    </div>
+                    <p class="text-sm leading-relaxed">
+                        Melayani masyarakat dengan teknologi informasi dan komunikasi yang inovatif untuk Pemalang yang lebih maju.
+                    </p>
+                </div>
+                
+                <div>
+                    <h4 class="font-semibold text-white mb-3 text-sm uppercase tracking-wide">Tautan Cepat</h4>
+                    <ul class="space-y-2 text-sm">
+                        <li><a href="#" class="hover:text-white transition">Profil Dinas</a></li>
+                        <li><a href="#" class="hover:text-white transition">Layanan Publik</a></li>
+                        <li><a href="#" class="hover:text-white transition">Berita &amp; Artikel</a></li>
+                        <li><a href="#" class="hover:text-white transition">Kontak Kami</a></li>
+                    </ul>
+                </div>
+                
+                <div>
+                    <h4 class="font-semibold text-white mb-3 text-sm uppercase tracking-wide">Hubungi Kami</h4>
+                    <ul class="space-y-2 text-sm">
+                        <li>Alamat: Jl. Pemuda No. 1, Pemalang</li>
+                        <li>Telepon: (0284) 321234</li>
+                        <li>Email: diskominfo@pemalangkab.go.id</li>
+                        <li class="pt-2 flex gap-3">
+                            <a href="#" class="hover:text-white transition">Facebook</a>
+                            <a href="#" class="hover:text-white transition">Instagram</a>
+                            <a href="#" class="hover:text-white transition">Twitter</a>
+                        </li>
+                    </ul>
+                </div>
+            </div>
+            
+            <div class="border-t border-gray-800 pt-6 text-center text-sm text-gray-500">
+                <p>&copy; 2025 Diskominfo Kabupaten Pemalang. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
